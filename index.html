@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Store Checkout</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        .container {
+            background: white;
+            padding: 2px;
+            border-radius: 10px;
+        }
+        h1 {
+            text-align: center;
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        input,select,button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+        button {
+            margin-top: 20px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .product {
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        #validationMessage {
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        #orderSummary {
+            margin-top: 25px;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            white-space: pre-line;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Mini Store Checkout System</h1>
+
+        <label for="customerName">Customer name
+            <input type="text" id="productCount" placeholder="Enter customer name">
+        </label>
+
+        <label for="productCount">Number of products
+            <input type="number" id="productCount" min="1" placeholder="Enter number of products">
+        </label>
+
+        <div id="productsContainer"></div>
+
+        <label for="deliveryOption">Delivery Option</label>
+
+        <select id="deliveryOption">
+            <option value="1">Store Pickup</option>
+            <option value="2">Standard Delivery</option>
+            <option value="3">Express Delivery</option>
+        </select>
+
+        <button type="button" id="calculateBtn">Calculate Order</button>
+
+        <div id="validationMessage"></div>
+
+        <div id="orderSummary"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
